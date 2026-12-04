@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" width="100%" alt="Fayez's pixel art cybersecurity workspace" />
+  <img src="banner.png" width="100%" alt="Fayez's pixel art cybersecurity workspace" />
 
   # Hi, I'm Fayez MABROUK 🦅
   **Cybersecurity Engineer · Cloud & DevSecOps · Systems & Networks**
