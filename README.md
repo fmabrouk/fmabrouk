@@ -72,9 +72,17 @@ I enjoy building secure, reliable and automated systems, combining software engi
 ## > GITHUB ANALYTICS
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=fmabrouk&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fmabrouk&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Repository languages" />
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=fmabrouk&amp;theme=github-dark&amp;hide_border=true" alt="Contribution activity" />
+
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fmabrouk&theme=github_dark" />
+
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fmabrouk&theme=github_dark" />
+
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fmabrouk&theme=github_dark" />
+
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fmabrouk&theme=github_dark" />
+
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=fmabrouk&theme=github_dark&utcOffset=1" />
+
 </div>
 
 ---
